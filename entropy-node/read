@@ -1,0 +1,15 @@
+In this question what i did was 
+i got a list of class labels and i have to calculate the entropy. why entropy? you may ask, entropy calculate the uncertainity of a class for eg, if there is uncertainity of a class 0.2 and other class 0.8 that mean
+class with 0.2 is correct answer.
+the formula for entropy is 
+E(s) = -summition of pi Log2 pi from i = 0 to C 
+c is class 
+pi is probability 
+why log? because it converts multiply to addition 
+but why here? If you have 8 possible classes, you need 3 bits of information to identify one (\(2^3 = 8\)). 
+The logarithm base 2 (log_2(8) = 3) is what extracts that "3." Without the log, you'd just have probabilities (decimals), which are hard to compare across different sized datasets.
+
+first get the length of array that is total count 
+now if array has 1 or less than 1 length the answer is clear
+now we get the unique class's count that we will use to calculate prob
+at last we apply the formula
